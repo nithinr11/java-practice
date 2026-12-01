@@ -2,9 +2,11 @@
 
 This repository contains my Java programs and solutions to different problem statements and coding challenges.  The goal of this repository is to practice Java programming, improve logical thinking, strengthen problem-solving skills, and learn new programming concepts.
 
-|Problem|Concepts|
-|-|-|
-|[Student Information System](student-information-system)|Classes, objects|
+| Problem | Concepts |
+
+|---------|----------|
+
+| \[Student Information System](student-information-system) | Classes, objects |
 
 | \[Employee Management System](employee-management-system) | Classes, objects, formatted output |
 
