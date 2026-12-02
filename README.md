@@ -10,3 +10,5 @@ This repository contains my Java programs and solutions to different problem sta
 
 | \[Employee Management System](employee-management-system) | Classes, objects, formatted output |
 
+| \[Library Book Management](library-book-management) | Classes, objects, methods with parameters |
+
