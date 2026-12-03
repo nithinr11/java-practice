@@ -12,3 +12,5 @@ This repository contains my Java programs and solutions to different problem sta
 
 | \[Library Book Management](library-book-management) | Classes, objects, methods with parameters |
 
+| \[Electricity Bill Calculation](electricity-bill-calculation) | Methods, if-else, formatted output |
+
