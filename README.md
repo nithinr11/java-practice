@@ -14,3 +14,5 @@ This repository contains my Java programs and solutions to different problem sta
 
 | \[Electricity Bill Calculation](electricity-bill-calculation) | Methods, if-else, formatted output |
 
+| \[Student Result Processing](student-result-processing) | Methods, nested if-else, formatted output |
+
