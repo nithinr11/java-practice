@@ -16,3 +16,5 @@ This repository contains my Java programs and solutions to different problem sta
 
 | \[Student Result Processing](student-result-processing) | Methods, nested if-else, formatted output |
 
+| \[Shopping Cart Application](shopping-cart-application) | Methods, arrays, loops, formatted output |
+
