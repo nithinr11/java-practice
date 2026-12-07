@@ -20,3 +20,5 @@ This repository contains my Java programs and solutions to different problem sta
 
 | \[Mobile Phone Details](mobile-phone-details) | Constructors, this keyword |
 
+| \[Rectangle Calculation](rectangle-calculation) | Constructors, methods with return values |
+
