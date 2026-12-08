@@ -22,3 +22,5 @@ This repository contains my Java programs and solutions to different problem sta
 
 | \[Rectangle Calculation](rectangle-calculation) | Constructors, methods with return values |
 
+| \[Employee Salary Management](employee-salary-management) | Constructor overloading, constructor chaining |
+
