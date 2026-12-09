@@ -24,3 +24,5 @@ This repository contains my Java programs and solutions to different problem sta
 
 | \[Employee Salary Management](employee-salary-management) | Constructor overloading, constructor chaining |
 
+| \[Product Registration System](product-registration-system) | Constructor overloading, constructor chaining |
+
