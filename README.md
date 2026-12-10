@@ -26,3 +26,5 @@ This repository contains my Java programs and solutions to different problem sta
 
 | \[Product Registration System](product-registration-system) | Constructor overloading, constructor chaining |
 
+| \[Bank Account Initialization](bank-account-initialization) | Constructor overloading, long data type |
+
