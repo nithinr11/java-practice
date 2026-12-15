@@ -36,3 +36,5 @@ This repository contains my Java programs and solutions to different problem sta
 
 | \[Distance Conversion Application](distance-conversion-application) | Method overloading by type and number of parameters |
 
+| \[Vehicle Management System](vehicle-management-system) | Inheritance, super keyword, method overriding |
+
