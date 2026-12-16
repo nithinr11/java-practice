@@ -38,3 +38,5 @@ This repository contains my Java programs and solutions to different problem sta
 
 | \[Vehicle Management System](vehicle-management-system) | Inheritance, super keyword, method overriding |
 
+| \[Student and Research Student Details](student-and-research-student-details) | Inheritance, super keyword, method overriding |
+
