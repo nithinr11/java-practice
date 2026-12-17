@@ -40,3 +40,5 @@ This repository contains my Java programs and solutions to different problem sta
 
 | \[Student and Research Student Details](student-and-research-student-details) | Inheritance, super keyword, method overriding |
 
+| \[Bank Account Initialization Using super()](bank-account-super-constructor) | Inheritance, super() constructor call |
+
