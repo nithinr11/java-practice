@@ -42,3 +42,5 @@ This repository contains my Java programs and solutions to different problem sta
 
 | \[Bank Account Initialization Using super()](bank-account-super-constructor) | Inheritance, super() constructor call |
 
+| \[Employee Payroll System](employee-payroll-system) | Inheritance, super() constructor call |
+
