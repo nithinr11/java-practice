@@ -44,3 +44,5 @@ This repository contains my Java programs and solutions to different problem sta
 
 | \[Employee Payroll System](employee-payroll-system) | Inheritance, super() constructor call |
 
+| \[Product and Electronic Product Details](product-and-electronic-product-details) | Inheritance, super.field and super.method() |
+
