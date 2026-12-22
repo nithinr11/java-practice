@@ -46,3 +46,5 @@ This repository contains my Java programs and solutions to different problem sta
 
 | \[Product and Electronic Product Details](product-and-electronic-product-details) | Inheritance, super.field and super.method() |
 
+| \[Sports Equipment Rental](sports-equipment-rental) | Inheritance, super.field and super.method() |
+
