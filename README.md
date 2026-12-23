@@ -48,3 +48,5 @@ This repository contains my Java programs and solutions to different problem sta
 
 | \[Sports Equipment Rental](sports-equipment-rental) | Inheritance, super.field and super.method() |
 
+| \[Person, Student and Graduate Student](person-student-and-graduate-student) | Multilevel inheritance, super() chaining |
+
