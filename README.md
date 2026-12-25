@@ -50,3 +50,5 @@ This repository contains my Java programs and solutions to different problem sta
 
 | \[Person, Student and Graduate Student](person-student-and-graduate-student) | Multilevel inheritance, super() chaining |
 
+| \[Vehicle, Car and Electric Car](vehicle-car-and-electric-car) | Multilevel inheritance, super() chaining |
+
